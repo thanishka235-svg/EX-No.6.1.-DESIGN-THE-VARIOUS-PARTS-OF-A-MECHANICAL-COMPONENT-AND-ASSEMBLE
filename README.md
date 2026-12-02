@@ -85,7 +85,7 @@ We place the base model onto the X-Y plane.
 4. Sync the Gears:
 	• Click Assemble → Motion Link.
 	• Select the Revolute joint of the top jaw and the Revolute joint of the bottom jaw.
-	• Check Reverse and click OK—dragging one handle will now open and close both jaws together.
+	• Check Reverse and click OK—dragging one handle will now open and close both jaws together. 
 
 ### STEP 5: 
 We follow the same steps for aligning the components onto their respective  slots on the base component.
